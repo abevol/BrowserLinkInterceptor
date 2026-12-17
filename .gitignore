@@ -1,0 +1,28 @@
+# Build results
+bin/
+obj/
+publish/
+
+# Visual Studio / Rider / IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+# Test results
+TestResults/
+coverage*/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
